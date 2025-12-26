@@ -1,0 +1,38 @@
+LLM Cost Increase ??? 
+(1). Prompt Large  size 
+(2). Repeated API Calls 
+(3). DO NOT FIX TOKEN LIMIT 
+
+
+Issue resolution 
+(1). Token tracking 
+(2). cost-calculation 
+(3). User-wise-limit 
+(4). Caching 
+(5). SQlite db for audit logs 
+
+
+create requirements.txt 
+
+uv add -r requirements.txt 
+
+App folder ---> 
+
+
+on first terminal 
+uvicorn app.main:app --reload
+
+on second terminal ::
+
+sqlite3 database\usage.db
+Inside SQLite:
+select * from usage;
+
+
+How can we control  LLM Cost :::
+
+(1). Token tracking 
+(2). Caching 
+(3). Rate limiting 
+(4). User-wise quota 
+(5). Persistant cost logging 
